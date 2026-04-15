@@ -64,4 +64,4 @@ El sistema fue desplegado utilizando Ngrok para pruebas remotas.
 
 ## Notas
 
-Este proyecto fue desarrollado como parte de una práctica académica, integrando conocimientos de desarrollo web full stack.
+Este proyecto fue desarrollado como parte de una práctica académica, integrando conocimientos de desarrollo web.

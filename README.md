@@ -62,6 +62,6 @@ El sistema fue desplegado utilizando Ngrok para pruebas remotas.
 * Gestión de usuarios
 * Conexión en tiempo real con la base de datos
 
-## 📌 Notas
+## Notas
 
 Este proyecto fue desarrollado como parte de una práctica académica, integrando conocimientos de desarrollo web full stack.
